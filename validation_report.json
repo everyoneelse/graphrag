@@ -1,0 +1,276 @@
+{
+  "parameter_accuracy": [
+    {
+      "model": "internlm2_500",
+      "target": 500,
+      "actual": 3120,
+      "error_percent": 524.0,
+      "acceptable": false
+    },
+    {
+      "model": "internlm2_1K",
+      "target": 1000,
+      "actual": 6984,
+      "error_percent": 598.4,
+      "acceptable": false
+    },
+    {
+      "model": "internlm2_2K",
+      "target": 2000,
+      "actual": 6984,
+      "error_percent": 249.2,
+      "acceptable": false
+    },
+    {
+      "model": "internlm2_5K",
+      "target": 5000,
+      "actual": 6984,
+      "error_percent": 39.68,
+      "acceptable": false
+    },
+    {
+      "model": "internlm2_10K",
+      "target": 10000,
+      "actual": 55536,
+      "error_percent": 455.36,
+      "acceptable": false
+    },
+    {
+      "model": "internlm2_20K",
+      "target": 20000,
+      "actual": 55536,
+      "error_percent": 177.68,
+      "acceptable": false
+    },
+    {
+      "model": "internlm2_50K",
+      "target": 50000,
+      "actual": 55536,
+      "error_percent": 11.072,
+      "acceptable": false
+    },
+    {
+      "model": "internlm2_100K",
+      "target": 100000,
+      "actual": 332448,
+      "error_percent": 232.44799999999998,
+      "acceptable": false
+    },
+    {
+      "model": "internlm2_200K",
+      "target": 200000,
+      "actual": 332448,
+      "error_percent": 66.224,
+      "acceptable": false
+    },
+    {
+      "model": "internlm2_500K",
+      "target": 500000,
+      "actual": 554016,
+      "error_percent": 10.8032,
+      "acceptable": false
+    },
+    {
+      "model": "internlm2_1M",
+      "target": 1000000,
+      "actual": 2656704,
+      "error_percent": 165.6704,
+      "acceptable": false
+    },
+    {
+      "model": "internlm2_2M",
+      "target": 2000000,
+      "actual": 2656704,
+      "error_percent": 32.8352,
+      "acceptable": false
+    },
+    {
+      "model": "internlm2_5M",
+      "target": 5000000,
+      "actual": 4721920,
+      "error_percent": 5.5616,
+      "acceptable": true
+    },
+    {
+      "model": "internlm2_10M",
+      "target": 10000000,
+      "actual": 21243264,
+      "error_percent": 112.43263999999999,
+      "acceptable": false
+    },
+    {
+      "model": "internlm2_20M",
+      "target": 20000000,
+      "actual": 21243264,
+      "error_percent": 6.2163200000000005,
+      "acceptable": true
+    },
+    {
+      "model": "internlm2_50M",
+      "target": 50000000,
+      "actual": 50348544,
+      "error_percent": 0.6970879999999999,
+      "acceptable": true
+    },
+    {
+      "model": "internlm2_100M",
+      "target": 100000000,
+      "actual": 169906944,
+      "error_percent": 69.90694400000001,
+      "acceptable": false
+    },
+    {
+      "model": "internlm2_200M",
+      "target": 200000000,
+      "actual": 198224640,
+      "error_percent": 0.88768,
+      "acceptable": true
+    },
+    {
+      "model": "internlm2_500M",
+      "target": 500000000,
+      "actual": 501051264,
+      "error_percent": 0.21025280000000002,
+      "acceptable": true
+    },
+    {
+      "model": "internlm2_1B",
+      "target": 1000000000,
+      "actual": 1019328000,
+      "error_percent": 1.9328,
+      "acceptable": true
+    }
+  ],
+  "architecture_consistency": [
+    {
+      "model": "internlm2_500",
+      "issues": [
+        "d_head=16 (should be 64)"
+      ],
+      "valid": false
+    },
+    {
+      "model": "internlm2_1K",
+      "issues": [
+        "d_head=24 (should be 64)"
+      ],
+      "valid": false
+    },
+    {
+      "model": "internlm2_2K",
+      "issues": [
+        "d_head=24 (should be 64)"
+      ],
+      "valid": false
+    },
+    {
+      "model": "internlm2_5K",
+      "issues": [
+        "d_head=24 (should be 64)"
+      ],
+      "valid": false
+    },
+    {
+      "model": "internlm2_10K",
+      "issues": [
+        "d_head=48 (should be 64)"
+      ],
+      "valid": false
+    },
+    {
+      "model": "internlm2_20K",
+      "issues": [
+        "d_head=48 (should be 64)"
+      ],
+      "valid": false
+    },
+    {
+      "model": "internlm2_50K",
+      "issues": [
+        "d_head=48 (should be 64)"
+      ],
+      "valid": false
+    },
+    {
+      "model": "internlm2_100K",
+      "issues": [
+        "d_head=96 (should be 64)"
+      ],
+      "valid": false
+    },
+    {
+      "model": "internlm2_200K",
+      "issues": [
+        "d_head=96 (should be 64)"
+      ],
+      "valid": false
+    },
+    {
+      "model": "internlm2_500K",
+      "issues": [
+        "d_head=96 (should be 64)"
+      ],
+      "valid": false
+    },
+    {
+      "model": "internlm2_1M",
+      "issues": [],
+      "valid": true
+    },
+    {
+      "model": "internlm2_2M",
+      "issues": [],
+      "valid": true
+    },
+    {
+      "model": "internlm2_5M",
+      "issues": [],
+      "valid": true
+    },
+    {
+      "model": "internlm2_10M",
+      "issues": [],
+      "valid": true
+    },
+    {
+      "model": "internlm2_20M",
+      "issues": [],
+      "valid": true
+    },
+    {
+      "model": "internlm2_50M",
+      "issues": [],
+      "valid": true
+    },
+    {
+      "model": "internlm2_100M",
+      "issues": [],
+      "valid": true
+    },
+    {
+      "model": "internlm2_200M",
+      "issues": [],
+      "valid": true
+    },
+    {
+      "model": "internlm2_500M",
+      "issues": [],
+      "valid": true
+    },
+    {
+      "model": "internlm2_1B",
+      "issues": [],
+      "valid": true
+    }
+  ],
+  "scaling_trends": {
+    "d_model_scaling_exponent": 0.34390031745024807,
+    "n_layer_scaling_exponent": 0.31313541474149287,
+    "expected_d_model_exponent": 0.25,
+    "expected_n_layer_exponent": 0.5,
+    "d_model_compliance": true,
+    "n_layer_compliance": false
+  },
+  "recommendations": [],
+  "issues": []
+}
