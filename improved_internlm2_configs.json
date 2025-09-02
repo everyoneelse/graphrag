@@ -1,0 +1,555 @@
+{
+  "metadata": {
+    "description": "Improved InternLM2 Scaling Configurations",
+    "based_on": "OpenAI Scaling Law with better parameter matching",
+    "parameter_range": "10^3 to 10^9 (transformer only)",
+    "vocab_size": 92544,
+    "embedding_excluded": true,
+    "max_error_tolerance": "5%"
+  },
+  "models": [
+    {
+      "name": "internlm2_1K",
+      "target_params_non_embedding": 1000,
+      "actual_params_non_embedding": 12384,
+      "parameter_error": 11.384,
+      "embedding_params": 2961408,
+      "lm_head_params": 2961408,
+      "total_params": 2973792,
+      "d_model": 32,
+      "n_layer": 1,
+      "n_head": 1,
+      "d_head": 32,
+      "intermediate_size": 128,
+      "vocab_size": 92544,
+      "max_position_embeddings": 32768,
+      "rms_norm_eps": 1e-05,
+      "tie_word_embeddings": false,
+      "d_model_per_layer": 32.0,
+      "params_per_layer": 12384.0,
+      "embedding_ratio": 0.9958356199761114
+    },
+    {
+      "name": "internlm2_3K",
+      "target_params_non_embedding": 3000,
+      "actual_params_non_embedding": 12384,
+      "parameter_error": 3.128,
+      "embedding_params": 2961408,
+      "lm_head_params": 2961408,
+      "total_params": 2973792,
+      "d_model": 32,
+      "n_layer": 1,
+      "n_head": 1,
+      "d_head": 32,
+      "intermediate_size": 128,
+      "vocab_size": 92544,
+      "max_position_embeddings": 32768,
+      "rms_norm_eps": 1e-05,
+      "tie_word_embeddings": false,
+      "d_model_per_layer": 32.0,
+      "params_per_layer": 12384.0,
+      "embedding_ratio": 0.9958356199761114
+    },
+    {
+      "name": "internlm2_10K",
+      "target_params_non_embedding": 10000,
+      "actual_params_non_embedding": 49344,
+      "parameter_error": 3.9344,
+      "embedding_params": 5922816,
+      "lm_head_params": 5922816,
+      "total_params": 5972160,
+      "d_model": 64,
+      "n_layer": 1,
+      "n_head": 1,
+      "d_head": 64,
+      "intermediate_size": 256,
+      "vocab_size": 92544,
+      "max_position_embeddings": 32768,
+      "rms_norm_eps": 1e-05,
+      "tie_word_embeddings": false,
+      "d_model_per_layer": 64.0,
+      "params_per_layer": 49344.0,
+      "embedding_ratio": 0.991737662755184
+    },
+    {
+      "name": "internlm2_30K",
+      "target_params_non_embedding": 30000,
+      "actual_params_non_embedding": 49344,
+      "parameter_error": 0.6448,
+      "embedding_params": 5922816,
+      "lm_head_params": 5922816,
+      "total_params": 5972160,
+      "d_model": 64,
+      "n_layer": 1,
+      "n_head": 1,
+      "d_head": 64,
+      "intermediate_size": 256,
+      "vocab_size": 92544,
+      "max_position_embeddings": 32768,
+      "rms_norm_eps": 1e-05,
+      "tie_word_embeddings": false,
+      "d_model_per_layer": 64.0,
+      "params_per_layer": 49344.0,
+      "embedding_ratio": 0.991737662755184
+    },
+    {
+      "name": "internlm2_100K",
+      "target_params_non_embedding": 100000,
+      "actual_params_non_embedding": 110880,
+      "parameter_error": 0.1088,
+      "embedding_params": 8884224,
+      "lm_head_params": 8884224,
+      "total_params": 8995104,
+      "d_model": 96,
+      "n_layer": 1,
+      "n_head": 1,
+      "d_head": 96,
+      "intermediate_size": 384,
+      "vocab_size": 92544,
+      "max_position_embeddings": 32768,
+      "rms_norm_eps": 1e-05,
+      "tie_word_embeddings": false,
+      "d_model_per_layer": 96.0,
+      "params_per_layer": 110880.0,
+      "embedding_ratio": 0.9876732942720841
+    },
+    {
+      "name": "internlm2_300K",
+      "target_params_non_embedding": 300000,
+      "actual_params_non_embedding": 307680,
+      "parameter_error": 0.0256,
+      "embedding_params": 14807040,
+      "lm_head_params": 14807040,
+      "total_params": 15114720,
+      "d_model": 160,
+      "n_layer": 1,
+      "n_head": 2,
+      "d_head": 80,
+      "intermediate_size": 640,
+      "vocab_size": 92544,
+      "max_position_embeddings": 32768,
+      "rms_norm_eps": 1e-05,
+      "tie_word_embeddings": false,
+      "d_model_per_layer": 160.0,
+      "params_per_layer": 307680.0,
+      "embedding_ratio": 0.9796436850963829
+    },
+    {
+      "name": "internlm2_1M",
+      "target_params_non_embedding": 1000000,
+      "actual_params_non_embedding": 984448,
+      "parameter_error": 0.015552,
+      "embedding_params": 11845632,
+      "lm_head_params": 11845632,
+      "total_params": 12830080,
+      "d_model": 128,
+      "n_layer": 5,
+      "n_head": 2,
+      "d_head": 64,
+      "intermediate_size": 512,
+      "vocab_size": 92544,
+      "max_position_embeddings": 32768,
+      "rms_norm_eps": 1e-05,
+      "tie_word_embeddings": false,
+      "d_model_per_layer": 25.6,
+      "params_per_layer": 196889.6,
+      "embedding_ratio": 0.9232703147603133
+    },
+    {
+      "name": "internlm2_3M",
+      "target_params_non_embedding": 3000000,
+      "actual_params_non_embedding": 2953088,
+      "parameter_error": 0.015637333333333333,
+      "embedding_params": 11845632,
+      "lm_head_params": 11845632,
+      "total_params": 14798720,
+      "d_model": 128,
+      "n_layer": 15,
+      "n_head": 2,
+      "d_head": 64,
+      "intermediate_size": 512,
+      "vocab_size": 92544,
+      "max_position_embeddings": 32768,
+      "rms_norm_eps": 1e-05,
+      "tie_word_embeddings": false,
+      "d_model_per_layer": 8.533333333333333,
+      "params_per_layer": 196872.53333333333,
+      "embedding_ratio": 0.8004497686286381
+    },
+    {
+      "name": "internlm2_10M",
+      "target_params_non_embedding": 10000000,
+      "actual_params_non_embedding": 9835840,
+      "parameter_error": 0.016416,
+      "embedding_params": 29614080,
+      "lm_head_params": 29614080,
+      "total_params": 39449920,
+      "d_model": 320,
+      "n_layer": 8,
+      "n_head": 5,
+      "d_head": 64,
+      "intermediate_size": 1280,
+      "vocab_size": 92544,
+      "max_position_embeddings": 32768,
+      "rms_norm_eps": 1e-05,
+      "tie_word_embeddings": false,
+      "d_model_per_layer": 40.0,
+      "params_per_layer": 1229480.0,
+      "embedding_ratio": 0.750675286540505
+    },
+    {
+      "name": "internlm2_30M",
+      "target_params_non_embedding": 30000000,
+      "actual_params_non_embedding": 30094464,
+      "parameter_error": 0.0031488,
+      "embedding_params": 35536896,
+      "lm_head_params": 35536896,
+      "total_params": 65631360,
+      "d_model": 384,
+      "n_layer": 17,
+      "n_head": 6,
+      "d_head": 64,
+      "intermediate_size": 1536,
+      "vocab_size": 92544,
+      "max_position_embeddings": 32768,
+      "rms_norm_eps": 1e-05,
+      "tie_word_embeddings": false,
+      "d_model_per_layer": 22.58823529411765,
+      "params_per_layer": 1770262.5882352942,
+      "embedding_ratio": 0.5414621302986865
+    },
+    {
+      "name": "internlm2_100M",
+      "target_params_non_embedding": 100000000,
+      "actual_params_non_embedding": 100680704,
+      "parameter_error": 0.00680704,
+      "embedding_params": 94765056,
+      "lm_head_params": 94765056,
+      "total_params": 195445760,
+      "d_model": 1024,
+      "n_layer": 8,
+      "n_head": 16,
+      "d_head": 64,
+      "intermediate_size": 4096,
+      "vocab_size": 92544,
+      "max_position_embeddings": 32768,
+      "rms_norm_eps": 1e-05,
+      "tie_word_embeddings": false,
+      "d_model_per_layer": 128.0,
+      "params_per_layer": 12585088.0,
+      "embedding_ratio": 0.4848662667330312
+    },
+    {
+      "name": "internlm2_300M",
+      "target_params_non_embedding": 300000000,
+      "actual_params_non_embedding": 298704000,
+      "parameter_error": 0.00432,
+      "embedding_params": 82919424,
+      "lm_head_params": 82919424,
+      "total_params": 381623424,
+      "d_model": 896,
+      "n_layer": 31,
+      "n_head": 14,
+      "d_head": 64,
+      "intermediate_size": 3584,
+      "vocab_size": 92544,
+      "max_position_embeddings": 32768,
+      "rms_norm_eps": 1e-05,
+      "tie_word_embeddings": false,
+      "d_model_per_layer": 28.903225806451612,
+      "params_per_layer": 9635612.903225806,
+      "embedding_ratio": 0.21728075056524832
+    },
+    {
+      "name": "internlm2_1B",
+      "target_params_non_embedding": 1000000000,
+      "actual_params_non_embedding": 999281536,
+      "parameter_error": 0.000718464,
+      "embedding_params": 130301952,
+      "lm_head_params": 130301952,
+      "total_params": 1129583488,
+      "d_model": 1408,
+      "n_layer": 42,
+      "n_head": 22,
+      "d_head": 64,
+      "intermediate_size": 5632,
+      "vocab_size": 92544,
+      "max_position_embeddings": 32768,
+      "rms_norm_eps": 1e-05,
+      "tie_word_embeddings": false,
+      "d_model_per_layer": 33.523809523809526,
+      "params_per_layer": 23792417.523809522,
+      "embedding_ratio": 0.11535398081173084
+    }
+  ],
+  "scaling_analysis": {
+    "parameter_scaling": [
+      {
+        "target": 1000,
+        "actual": 12384,
+        "error": 11.384
+      },
+      {
+        "target": 3000,
+        "actual": 12384,
+        "error": 3.128
+      },
+      {
+        "target": 10000,
+        "actual": 49344,
+        "error": 3.9344
+      },
+      {
+        "target": 30000,
+        "actual": 49344,
+        "error": 0.6448
+      },
+      {
+        "target": 100000,
+        "actual": 110880,
+        "error": 0.1088
+      },
+      {
+        "target": 300000,
+        "actual": 307680,
+        "error": 0.0256
+      },
+      {
+        "target": 1000000,
+        "actual": 984448,
+        "error": 0.015552
+      },
+      {
+        "target": 3000000,
+        "actual": 2953088,
+        "error": 0.015637333333333333
+      },
+      {
+        "target": 10000000,
+        "actual": 9835840,
+        "error": 0.016416
+      },
+      {
+        "target": 30000000,
+        "actual": 30094464,
+        "error": 0.0031488
+      },
+      {
+        "target": 100000000,
+        "actual": 100680704,
+        "error": 0.00680704
+      },
+      {
+        "target": 300000000,
+        "actual": 298704000,
+        "error": 0.00432
+      },
+      {
+        "target": 1000000000,
+        "actual": 999281536,
+        "error": 0.000718464
+      }
+    ],
+    "d_model_scaling": [
+      {
+        "params": 1000,
+        "d_model": 32,
+        "scaling_factor": 5.6904941121245525
+      },
+      {
+        "params": 3000,
+        "d_model": 32,
+        "scaling_factor": 4.32384049538251
+      },
+      {
+        "params": 10000,
+        "d_model": 64,
+        "scaling_factor": 6.4
+      },
+      {
+        "params": 30000,
+        "d_model": 64,
+        "scaling_factor": 4.862948388170192
+      },
+      {
+        "params": 100000,
+        "d_model": 96,
+        "scaling_factor": 5.398476721827351
+      },
+      {
+        "params": 300000,
+        "d_model": 160,
+        "scaling_factor": 6.836592102339745
+      },
+      {
+        "params": 1000000,
+        "d_model": 128,
+        "scaling_factor": 4.047715405015525
+      },
+      {
+        "params": 3000000,
+        "d_model": 128,
+        "scaling_factor": 3.0755986100924857
+      },
+      {
+        "params": 10000000,
+        "d_model": 320,
+        "scaling_factor": 5.690494112124553
+      },
+      {
+        "params": 30000000,
+        "d_model": 384,
+        "scaling_factor": 5.188608594459012
+      },
+      {
+        "params": 100000000,
+        "d_model": 1024,
+        "scaling_factor": 10.24
+      },
+      {
+        "params": 300000000,
+        "d_model": 896,
+        "scaling_factor": 6.808127743438269
+      },
+      {
+        "params": 1000000000,
+        "d_model": 1408,
+        "scaling_factor": 7.917765858680115
+      }
+    ],
+    "n_layer_scaling": [
+      {
+        "params": 1000,
+        "n_layer": 1,
+        "scaling_factor": 0.12589254117941673
+      },
+      {
+        "params": 3000,
+        "n_layer": 1,
+        "scaling_factor": 0.09054482289358798
+      },
+      {
+        "params": 10000,
+        "n_layer": 1,
+        "scaling_factor": 0.06309573444801933
+      },
+      {
+        "params": 30000,
+        "n_layer": 1,
+        "scaling_factor": 0.04537990930530866
+      },
+      {
+        "params": 100000,
+        "n_layer": 1,
+        "scaling_factor": 0.0316227766016838
+      },
+      {
+        "params": 300000,
+        "n_layer": 1,
+        "scaling_factor": 0.022743831206984165
+      },
+      {
+        "params": 1000000,
+        "n_layer": 5,
+        "scaling_factor": 0.07924465962305569
+      },
+      {
+        "params": 3000000,
+        "n_layer": 15,
+        "scaling_factor": 0.17098376767071027
+      },
+      {
+        "params": 10000000,
+        "n_layer": 8,
+        "scaling_factor": 0.06354625877794254
+      },
+      {
+        "params": 30000000,
+        "n_layer": 17,
+        "scaling_factor": 0.09712086571592506
+      },
+      {
+        "params": 100000000,
+        "n_layer": 8,
+        "scaling_factor": 0.03184857364427979
+      },
+      {
+        "params": 300000000,
+        "n_layer": 31,
+        "scaling_factor": 0.08876163991089167
+      },
+      {
+        "params": 1000000000,
+        "n_layer": 42,
+        "scaling_factor": 0.08380101722869296
+      }
+    ],
+    "ratio_trends": [
+      {
+        "params": 1000,
+        "d_model_per_layer": 32.0,
+        "embedding_ratio": 0.9958356199761114
+      },
+      {
+        "params": 3000,
+        "d_model_per_layer": 32.0,
+        "embedding_ratio": 0.9958356199761114
+      },
+      {
+        "params": 10000,
+        "d_model_per_layer": 64.0,
+        "embedding_ratio": 0.991737662755184
+      },
+      {
+        "params": 30000,
+        "d_model_per_layer": 64.0,
+        "embedding_ratio": 0.991737662755184
+      },
+      {
+        "params": 100000,
+        "d_model_per_layer": 96.0,
+        "embedding_ratio": 0.9876732942720841
+      },
+      {
+        "params": 300000,
+        "d_model_per_layer": 160.0,
+        "embedding_ratio": 0.9796436850963829
+      },
+      {
+        "params": 1000000,
+        "d_model_per_layer": 25.6,
+        "embedding_ratio": 0.9232703147603133
+      },
+      {
+        "params": 3000000,
+        "d_model_per_layer": 8.533333333333333,
+        "embedding_ratio": 0.8004497686286381
+      },
+      {
+        "params": 10000000,
+        "d_model_per_layer": 40.0,
+        "embedding_ratio": 0.750675286540505
+      },
+      {
+        "params": 30000000,
+        "d_model_per_layer": 22.58823529411765,
+        "embedding_ratio": 0.5414621302986865
+      },
+      {
+        "params": 100000000,
+        "d_model_per_layer": 128.0,
+        "embedding_ratio": 0.4848662667330312
+      },
+      {
+        "params": 300000000,
+        "d_model_per_layer": 28.903225806451612,
+        "embedding_ratio": 0.21728075056524832
+      },
+      {
+        "params": 1000000000,
+        "d_model_per_layer": 33.523809523809526,
+        "embedding_ratio": 0.11535398081173084
+      }
+    ]
+  }
+}

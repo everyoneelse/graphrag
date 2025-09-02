@@ -1,0 +1,38 @@
+{
+  "model_config": {
+    "hidden_size": 96,
+    "num_hidden_layers": 3,
+    "num_attention_heads": 1,
+    "intermediate_size": 384,
+    "vocab_size": 92544,
+    "max_position_embeddings": 32768
+  },
+  "training_args": {
+    "learning_rate": 0.0003,
+    "per_device_train_batch_size": 64,
+    "per_device_eval_batch_size": 64,
+    "num_train_epochs": 3,
+    "max_steps": 10000,
+    "warmup_steps": 500,
+    "logging_steps": 100,
+    "save_steps": 1000,
+    "eval_steps": 500,
+    "weight_decay": 0.01,
+    "adam_beta1": 0.9,
+    "adam_beta2": 0.95,
+    "adam_epsilon": 1e-08,
+    "max_grad_norm": 1.0,
+    "lr_scheduler_type": "cosine",
+    "dataloader_num_workers": 4,
+    "bf16": true,
+    "gradient_checkpointing": false,
+    "ddp_find_unused_parameters": false
+  },
+  "scaling_info": {
+    "size_category": "tiny",
+    "transformer_params": 332448,
+    "total_params": 9216672,
+    "recommended_gpu_memory": "< 1GB",
+    "estimated_training_time": "minutes"
+  }
+}
